@@ -1,0 +1,42 @@
+---
+import Base from '../../layouts/Base.astro';
+import papers from '../../data/papers.json';
+const years = [...new Set(papers.map(p => p.year))];
+---
+<Base title="Publications" page="publications">
+  <div class="heading"><h1>Publications</h1></div>
+  {papers.some(p => p.coFirst?.length) && <p class="credit">* Co-first authors (equal contribution)</p>}
+  {years.map(year => (
+    <section class="group">
+      <h2>{year}</h2>
+      <div>
+        {papers.filter(p => p.year === year).map(p => (
+          <article>
+            <h3>{p.url ? <a href={p.url}>{p.title}</a> : p.title}</h3>
+            {p.authors && <p class="authors">{p.authors.map((author,i) => (
+              <Fragment>{i ? (i === p.authors.length-1 ? ', and ' : ', ') : ''}{author === 'Yalong Luo' ? <strong>{author}</strong> : author}{p.coFirst?.includes(author) && <sup>*</sup>}</Fragment>
+            ))}.</p>}
+            <p class="muted"><em>{p.book}</em>.</p>
+            <div class="meta"><span class="tag">{p.venue}</span>{p.status && <span>{p.status}</span>}{p.url && <a href={p.url}>DOI ↗</a>}</div>
+          </article>
+        ))}
+      </div>
+    </section>
+  ))}
+</Base>
+<style>
+.heading{margin:28px 0 8px;background:var(--green);padding:32px clamp(20px,4vw,42px);border-left:7px solid var(--yellow)}
+h1{color:white;margin:0;font-size:clamp(29px,5vw,40px)}
+.group{display:grid;grid-template-columns:100px 1fr;gap:28px}
+.group h2{font-size:28px}
+.group h2:after{background:var(--orange);width:26px}
+article+article{border-top:1px solid var(--line);margin-top:24px;padding-top:24px}
+h3{font-size:19px;line-height:1.4;letter-spacing:-.02em}
+h3 a{text-decoration:none}
+h3 a:hover{text-decoration:underline;text-decoration-color:var(--orange)}
+p{font-size:15px;margin:7px 0}
+strong{color:var(--green);box-shadow:inset 0 -3px var(--yellow)}
+.meta{display:flex;gap:14px;align-items:center;font-size:14px;margin-top:14px}
+@media(max-width:650px){.group{grid-template-columns:1fr;gap:16px}.group h2{margin:0;font-size:23px}.heading{padding-block:22px}h3{font-size:17px}}
+sup{font-weight:700;color:var(--green);line-height:0}.credit{font-size:14px;color:var(--green)}
+</style>

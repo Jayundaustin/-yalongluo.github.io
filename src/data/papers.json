@@ -1,0 +1,63 @@
+[
+  {
+    "year": 2027,
+    "title": "AI, Paper, Scissors: Designing AI-Assisted Collage Creation for Therapeutic Engagement",
+    "venue": "CHI ’27",
+    "status": "Accepted",
+    "book": "Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems",
+    "authors": [
+      "Yalong Luo",
+      "Leyan Wu",
+      "Jingyi Yang",
+      "Haojie Zhou",
+      "Pengcheng An",
+      "Wanling Cai",
+      "Yucheng Jin"
+    ]
+  },
+  {
+    "year": 2026,
+    "title": "Disrupted Harmony: How Visual–Audio Incongruence Influences Creativity in Collage Making",
+    "venue": "ICMI ’26",
+    "url": "https://doi.org/10.1145/3776574.3831204",
+    "book": "Proceedings of the 28th International Conference on Multimodal Interaction, pp. 912–920",
+    "authors": [
+      "Leyan Wu",
+      "Yalong Luo",
+      "Andi Wan",
+      "Yucheng Jin"
+    ]
+  },
+  {
+    "year": 2026,
+    "title": "CollaDrum: Designing a Tangible Interactive Sonic System to Foster Collaboration in Children with Autism Spectrum Disorder",
+    "venue": "CHI ’26 EA",
+    "url": "https://doi.org/10.1145/3772363.3799088",
+    "book": "Extended Abstracts of the 2026 CHI Conference on Human Factors in Computing Systems",
+    "authors": [
+      "Yinhan Gao",
+      "Yalong Luo",
+      "Wenwei Jiang",
+      "Wanling Cai",
+      "Yucheng Jin"
+    ],
+    "coFirst": [
+      "Yinhan Gao",
+      "Yalong Luo"
+    ]
+  },
+  {
+    "year": 2025,
+    "title": "Exploring the Impacts of AI Technologies on Digital Collage Creation",
+    "venue": "CHI ’25 EA",
+    "authors": [
+      "Yalong Luo",
+      "Leyan Wu",
+      "Yirui Huang",
+      "Wanling Cai",
+      "Yucheng Jin"
+    ],
+    "url": "https://doi.org/10.1145/3706599.3719860",
+    "book": "Extended Abstracts of the 2025 CHI Conference on Human Factors in Computing Systems"
+  }
+]
